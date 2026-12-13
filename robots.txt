@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://866zx.github.io/daily-life-guides/sitemap.xml
