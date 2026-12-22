@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-22**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-23**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
@@ -8,8 +8,10 @@
 
 ## 精选专题目录
 
+- [东京女子图鉴志野：从陪酒女到店长的真实职场进阶](https://866zx.github.io/daily-life-guides/p-324807.html) — [原文直达](https://mfzetur.cn/p-132935-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E5BF97E9878E.html)
 - [www.8x8x.com.cn 访问异常：老用户实测与替代方案](https://866zx.github.io/daily-life-guides/p-324362.html) — [原文直达](https://mz0m72.cn/p-131414-www8x8xcomcn.html)
 - [8x8x海外华人在线搜索观看：真实体验与避坑指南](https://866zx.github.io/daily-life-guides/p-324179.html) — [原文直达](https://mfzetur.cn/p-131404-8x8xE6B5B7E5A496E58D8EE4BABAE59CA8E7BABFE6909CE7B4A2E8A782E79C8B.html)
+- [carmen卡萌酱：从虚拟形象到商业IP的运营逻辑拆解](https://866zx.github.io/daily-life-guides/p-324800.html) — [原文直达](https://mfzetur.cn/p-133172-carmenE58DA1E8908CE985B1.html)
 - [毛驴县令代表什么数字：解析民间谜语背后的逻辑陷阱](https://866zx.github.io/daily-life-guides/p-324497.html) — [原文直达](https://ezsnjlp.cn/p-131384-E6AF9BE9A9B4E58EBFE4BBA4E4BBA3E8A1A8E4BB80E4B988E695B0E5AD97.html)
 - [东京女子图鉴第三弹：被误读的职场续作与真实困境](https://866zx.github.io/daily-life-guides/p-324363.html) — [原文直达](https://mz0m72.cn/p-131265-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E7ACACE4B889E5BCB9.html)
 - [阳光房隔热膜怎么选：避坑指南与核心参数全解析](https://866zx.github.io/daily-life-guides/p-324164.html) — [原文直达](https://ie7g4fj.cn/p-131348-E998B3E58589E688BFE99A94E783ADE8869CE6808EE4B988E98089.html)
@@ -46,8 +48,6 @@
 - [汽车电瓶亏电打不开门怎么办？机械钥匙与应急启动详解](https://866zx.github.io/daily-life-guides/p-318338.html) — [原文直达](https://kqhwd.cn/p-126974-E6B1BDE8BDA6E794B5E793B6E4BA8FE794B5E68993E4B88DE5BC80E997A8E6808EE4B988E58A9E.html)
 - [保温杯里一股霉味怎么办？深挖根源与彻底清除方案](https://866zx.github.io/daily-life-guides/p-318333.html) — [原文直达](https://rpkkrdu.cn/p-126973-E4BF9DE6B8A9E69DAFE9878CE4B880E882A1E99C89E591B3E6808EE4B988E58A9E.html)
 - [高速ETC怎么办理网点全流程：避坑指南与办理时效详解](https://866zx.github.io/daily-life-guides/p-318251.html) — [原文直达](https://atixwm.cn/p-126979-E9AB98E9809FetcE6808EE4B988E58A9EE79086E7BD91E782B9.html)
-- [高速etc怎么办理需要什么手续？车主必看避坑指南](https://866zx.github.io/daily-life-guides/p-318231.html) — [原文直达](https://gyfdjz.cn/p-126976-E9AB98E9809FetcE6808EE4B988E58A9EE79086E99C80E8A681E4BB80E4B988E6898BE7BBAD.html)
-- [卫生间反味自己怎么解决：排查源头与封堵技巧](https://866zx.github.io/daily-life-guides/p-318227.html) — [原文直达](https://ezsnjlp.cn/p-126536-E58DABE7949FE997B4E58F8DE591B3E887AAE5B7B1E6808EE4B988E8A7A3E586B3.html)
 
 ## 全网合作新站与专题索引
 
@@ -56,28 +56,28 @@
 - [UCIBWV问答攻略专题首页](http://wen.ucibwv.cn/)
 - [steam登录失败原因大全：账号安全、网络与客户端实测修复方案](http://wen.vtvvkd.cn/p-130619-steamE799BBE5BD95.html)
 - [鲁冰花《后来的我们》歌词版权与合法获取渠道指南](http://wen.xezwrm.cn/p-87816-f2-E9B281E586B0E88AB1E6AD8CE8AF8DE698AFE4BB80E4B988.html)
-- [法国情人：从文学原型到文化符号的演变考据](http://wen.jqvpre.cn/p-132053-E6B395E59BBDE68385E4BABA.html)
+- [战争与人：从古战场到现代冲突的生存本质重构](http://wen.jqvpre.cn/p-132051-E68898E4BA89E5928CE4BABA.html)
 - [圣斗士星矢冥王篇：神话力量体系、篇章结局与永恒争议全解析](http://wen.edatyu.cn/p-130566-E59CA3E69697E5A3ABE6989FE79FA2E586A5E78E8BE7AF87.html)
 - [婚前试爱床戏避坑要点与代表作品评析](http://wen.xmysed.cn/p-87440-f2-E5A99AE5898DE8AF95E788B1E5BA8AE6888FE981BFE59D91E8A681E782B9.html)
 - [美国队长1口碑评分与争议焦点完整梳理](http://wen.pkwtfy.cn/p-87319-f2-E7BE8EE59BBDE9989FE995BF1E981BFE59D91E8A681E782B9.html)
 - [苗阜王声相声大全是什么类型的艺术表演](http://wen.tvxwxq.cn/p-87194-f2-E88B97E9989CE78E8BE5A3B0E79BB8E5A3B0E5A4A7E585A8E698AFE4BB80E4B988.html)
 - [解析「睫毛弯弯」：从王雅洁原唱到翻红背后的音乐传播逻辑](http://wen.engfbu.cn/p-131930-E79DABE6AF9BE5BCAFE5BCAF.html)
-- [美女搞机：从参数党到实战派的硬核指南](http://wen.xgobab.cn/p-131101-E7BE8EE5A5B3E6909EE69CBA.html)
+- [XGOBAB问答攻略专题首页](http://wen.xgobab.cn/)
 - [《毛驴县令》发展脉络与近年关注度回顾：时间线与当下热议点](http://wen.lrnmvo.cn/p-123230-f2-E6AF9BE9A9B4E58EBFE4BBA4E698AFE4BB80E4B988E6848FE6809DE5B8B8E8A781E997AEE9A298.html)
 - [小井胡同选攻略与常见避坑指南](http://wen.vdmyyh.cn/p-86692-f2-E5B08FE4BA95E883A1E5908CE8AFA6E7BB86E8A7A3E69E90.html)
 - [赵丽颖微博常见问题与互动功能使用指南](http://wen.umvbsi.cn/p-86569-f2-E8B5B5E4B8BDE9A296E5BEAEE58D9A2027E69C80E696B0E8A7A3E7AD94.html)
 - [徐庆东导演作品盘点：从《重案六组》看刑侦剧创作逻辑](http://wen.ysaxgb.cn/p-131617-E5BE90E5BA86E4B89C.html)
-- [k8影院官方网站最新域名导航与使用指南2024](http://wen.bug9.cn/p-130580-k8E5BDB1E999A2.html)
+- [哈利波特与死亡圣器下：书籍与电影的完整对比分析](http://wen.bug9.cn/p-131148-E59388E588A9E6B3A2E789B9E4B88EE6ADBBE4BAA1E59CA3E599A8E4B88B.html)
 - [百色起义与第二次北伐：关联与战略意义解读](http://wen.srxdl.cn/p-86199-f2-E799BEE889B2E8B5B7E4B989E698AFE4BB80E4B988.html)
 - [男同videos分类解析：从独立制片到商业发行的真实生态](http://wen.xiaoguanggao.cn/p-130625-E794B7E5908Cvideos.html)
 - [《仙剑三》核心全貌解析：剧情关键词世界观与代表角色深度拆解](http://wen.lyspa.cn/p-85822-f2-E4BB99E58991E4B889E8AFA6E7BB86E8A7A3E69E90.html)
-- [「我女朋友的男朋友2」：为何续集口碑往往不如预期](https://cormp.cn/p-113731-E68891E5A5B3E69C8BE58F8BE79A84E794B7E69C8BE58F8B2.html)
-- [聊斋之花弄月：揭秘古装剧改编中最常见的三大误区](https://cormp.cn/p-72655-E8818AE6968BE4B98BE88AB1E5BC84E69C88.html)
-- [东京女子图鉴双语字幕：高清资源获取与观看指南](https://cormp.cn/p-114393-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E58F8CE8AFADE5AD97E5B995.html)
-- [carmen卡萌酱：从虚拟偶像到文化符号的演变](https://atixwm.cn/p-102888-carmenE58DA1E8908CE985B1.html)
-- [爸爸的情人是儿子的女朋友怎么称呼？理清这层关系别乱叫](https://atixwm.cn/p-121330-E788B8E788B8E79A84E68385E4BABAE698AFE584BFE5AD90E79A84E5A5B3E69C8BE58F8BE6808EE4B988E7A7B0E591BC.html)
-- [阳光房隔热膜的弊端：专业避坑指南与真实体验](https://atixwm.cn/p-102948-E998B3E58589E688BFE99A94E783ADE8869CE79A84E5BC8AE7ABAF.html)
-- [少女图片摄影新手避坑指南：从取景到后期的实操细节](https://kmwht.cn/p-130747-E5B091E5A5B3E59BBEE78987.html)
-- [卡拉什尼科夫：AK系列步枪的设计者与冷战时代的武器传奇](https://kmwht.cn/p-130749-E58DA1E68B89E4BB80E5B0BCE7A791E5A4AB.html)
-- [毛驴县令：全集观看顺序与剧集特色深度解析](https://gyfdjz.cn/p-107937-E6AF9BE9A9B4E58EBFE4BBA4E8A782E79C8BE9A1BAE5BA8F.html)
-- [女生私处健康：常见炎症分类与护理边界](http://wen.ysaxgb.cn/p-131603-E5A5B3E7949FE7A781E5A484.html)
+- [阳光房隔热膜和遮阳帘哪个效果好？实测对比分析与选购避坑指南](https://atixwm.cn/p-118763-E998B3E58589E688BFE99A94E783ADE8869CE5928CE981AEE998B3E5B898E593AAE4B8AAE69588E69E9CE5A5BD.html)
+- [梦想家汽车购车避坑指南：MY24改款实测对比燃油版](https://atixwm.cn/p-105945-E6A2A6E683B3E5AEB6E6B1BDE8BDA6.html)
+- [欧美日韩国家政治：从冷战遗产到当代博弈的结构性分析](https://atixwm.cn/p-105706-E6ACA7E7BE8EE697A5E99FA9E59BBDE5AEB6E694BFE6B2BB.html)
+- [粉红色的回忆简谱在线播放：从乐理到实操的完整指南](https://atixwm.cn/p-105051-E7B289E7BAA2E889B2E79A84E59B9EE5BF86E7AE80E8B0B1E59CA8E7BABFE692ADE694BE.html)
+- [东京女子图鉴百度网盘：高清资源获取与避坑指南](https://atixwm.cn/p-105111-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E799BEE5BAA6E7BD91E79B98.html)
+- [小画家：儿童绘画启蒙的三大误区与避坑指南](https://ezsnjlp.cn/p-130738-E5B08FE794BBE5AEB6.html)
+- [教师3：从经典IP到教育工具的全方位解读与避坑指南](https://ezsnjlp.cn/p-130732-E69599E5B8883.html)
+- [韩片网真的好看吗？老用户三年使用深度复盘](https://ezsnjlp.cn/p-130731-E99FA9E78987E7BD91.html)
+- [雷速登闪电冲线：国产竞速动画的巅峰与遗憾](https://mfzetur.cn/p-72024-E99BB7E9809FE799BBE997AAE794B5E586B2E7BABF.html)
+- [王甜心：独立音乐人突破流派的真实成长路径与作品特质分析](https://mfzetur.cn/p-68934-E78E8BE7949CE5BF83.html)
