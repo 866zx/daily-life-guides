@@ -8,6 +8,7 @@
 
 ## 精选专题目录
 
+- [禁闭岛真相：揭秘这部悬疑电影的核心设定与争议点](https://866zx.github.io/daily-life-guides/p-324996.html) — [原文直达](http://wen.ysaxgb.cn/p-137680-E7A681E997ADE5B29BE79C9FE79BB8E588B0E5BA95E698AFE4BB80E4B988.html)
 - [东京女子图鉴志野：从陪酒女到店长的真实职场进阶](https://866zx.github.io/daily-life-guides/p-324807.html) — [原文直达](https://mfzetur.cn/p-132935-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E5BF97E9878E.html)
 - [www.8x8x.com.cn 访问异常：老用户实测与替代方案](https://866zx.github.io/daily-life-guides/p-324362.html) — [原文直达](https://mz0m72.cn/p-131414-www8x8xcomcn.html)
 - [8x8x海外华人在线搜索观看：真实体验与避坑指南](https://866zx.github.io/daily-life-guides/p-324179.html) — [原文直达](https://mfzetur.cn/p-131404-8x8xE6B5B7E5A496E58D8EE4BABAE59CA8E7BABFE6909CE7B4A2E8A782E79C8B.html)
@@ -47,7 +48,6 @@
 - [高速ETC怎么办理？新手避坑全流程与选卡实测对比](https://866zx.github.io/daily-life-guides/p-318354.html) — [原文直达](https://cormp.cn/p-126978-E9AB98E9809FETCE6808EE4B988E58A9EE79086.html)
 - [汽车电瓶亏电打不开门怎么办？机械钥匙与应急启动详解](https://866zx.github.io/daily-life-guides/p-318338.html) — [原文直达](https://kqhwd.cn/p-126974-E6B1BDE8BDA6E794B5E793B6E4BA8FE794B5E68993E4B88DE5BC80E997A8E6808EE4B988E58A9E.html)
 - [保温杯里一股霉味怎么办？深挖根源与彻底清除方案](https://866zx.github.io/daily-life-guides/p-318333.html) — [原文直达](https://rpkkrdu.cn/p-126973-E4BF9DE6B8A9E69DAFE9878CE4B880E882A1E99C89E591B3E6808EE4B988E58A9E.html)
-- [高速ETC怎么办理网点全流程：避坑指南与办理时效详解](https://866zx.github.io/daily-life-guides/p-318251.html) — [原文直达](https://atixwm.cn/p-126979-E9AB98E9809FetcE6808EE4B988E58A9EE79086E7BD91E782B9.html)
 
 ## 全网合作新站与专题索引
 
@@ -66,7 +66,7 @@
 - [《毛驴县令》发展脉络与近年关注度回顾：时间线与当下热议点](http://wen.lrnmvo.cn/p-123230-f2-E6AF9BE9A9B4E58EBFE4BBA4E698AFE4BB80E4B988E6848FE6809DE5B8B8E8A781E997AEE9A298.html)
 - [小井胡同选攻略与常见避坑指南](http://wen.vdmyyh.cn/p-86692-f2-E5B08FE4BA95E883A1E5908CE8AFA6E7BB86E8A7A3E69E90.html)
 - [赵丽颖微博常见问题与互动功能使用指南](http://wen.umvbsi.cn/p-86569-f2-E8B5B5E4B8BDE9A296E5BEAEE58D9A2027E69C80E696B0E8A7A3E7AD94.html)
-- [徐庆东导演作品盘点：从《重案六组》看刑侦剧创作逻辑](http://wen.ysaxgb.cn/p-131617-E5BE90E5BA86E4B89C.html)
+- [禁闭岛真相：揭秘这部悬疑电影的核心设定与争议点](http://wen.ysaxgb.cn/p-137680-E7A681E997ADE5B29BE79C9FE79BB8E588B0E5BA95E698AFE4BB80E4B988.html)
 - [哈利波特与死亡圣器下：书籍与电影的完整对比分析](http://wen.bug9.cn/p-131148-E59388E588A9E6B3A2E789B9E4B88EE6ADBBE4BAA1E59CA3E599A8E4B88B.html)
 - [百色起义与第二次北伐：关联与战略意义解读](http://wen.srxdl.cn/p-86199-f2-E799BEE889B2E8B5B7E4B989E698AFE4BB80E4B988.html)
 - [男同videos分类解析：从独立制片到商业发行的真实生态](http://wen.xiaoguanggao.cn/p-130625-E794B7E5908Cvideos.html)
