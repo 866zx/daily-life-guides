@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-23**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-24**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
@@ -29,6 +29,8 @@
 - [iPhone 应用打开即闪退与内存排查修复](https://866zx.github.io/daily-life-guides/ref-327887.html) — [原文直达](https://bpaukay.cn/ref-ios-app-crash-instant.html)
 - [iPhone 连接 CarPlay 频繁断连或黑屏修复](https://866zx.github.io/daily-life-guides/ref-327886.html) — [原文直达](https://bpaukay.cn/ref-ios-carplay-disconnect.html)
 - [BLG联盟之夜荣耀时刻：电竞巅峰对决背后的荣耀与争议](https://866zx.github.io/daily-life-guides/p-327929.html) — [原文直达](http://wen.ysaxgb.cn/p-139738-blgE88194E79B9FE4B98BE5A49CE88DA3E88080E697B6E588BBE698AFE4BB80E4B988.html)
+- [BLG全员当选年度最佳阵容：含金量与背后逻辑深度解析](https://866zx.github.io/daily-life-guides/p-328201.html) — [原文直达](https://ndgmrcm.cn/p-140437-blgE585A8E59198E5BD93E98089E5B9B4E5BAA6E69C80E4BDB3E998B5E5AEB9E698AFE4BB80E4B988E6848FE6809D.html)
+- [BLG全员当选年度最佳阵容是什么时候揭晓的](https://866zx.github.io/daily-life-guides/p-328197.html) — [原文直达](https://mfzetur.cn/p-140438-blgE585A8E59198E5BD93E98089E5B9B4E5BAA6E69C80E4BDB3E998B5E5AEB9E698AFE4BB80E4B988E697B6E58099.html)
 - [云初令结局是什么？看完这三条线才算真看懂](https://866zx.github.io/daily-life-guides/p-325894.html) — [原文直达](http://wen.ucibwv.cn/p-138301-E4BA91E5889DE4BBA4E7BB93E5B180E698AFE4BB80E4B988.html)
 - [禁闭岛真相：揭秘这部悬疑电影的核心设定与争议点](https://866zx.github.io/daily-life-guides/p-324996.html) — [原文直达](http://wen.ysaxgb.cn/p-137680-E7A681E997ADE5B29BE79C9FE79BB8E588B0E5BA95E698AFE4BB80E4B988.html)
 - [东京女子图鉴志野：从陪酒女到店长的真实职场进阶](https://866zx.github.io/daily-life-guides/p-324807.html) — [原文直达](https://mfzetur.cn/p-132935-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E5BF97E9878E.html)
@@ -46,8 +48,6 @@
 - [公积金提取别乱提：买房、还贷、租房额度怎么选](https://866zx.github.io/daily-life-guides/p-285731.html) — [原文直达](http://wen.xezwrm.cn/p-92856-E585ACE7A7AFE98791E68F90E58F96.html)
 - [汽车电瓶亏电打不着火 哒哒哒响原因与应急处理全解析](https://866zx.github.io/daily-life-guides/p-318262.html) — [原文直达](https://mz0m72.cn/p-126964-E6B1BDE8BDA6E794B5E793B6E4BA8FE794B5E68993E4B88DE79D80E781ABE6808EE4B988E58A9EE4B880E5A4A7E781ABE5B0B1E59392E59392E59392.html)
 - [个税专项附加扣除怎么填报(附步骤图解)：3分钟搞定](https://866zx.github.io/daily-life-guides/p-317779.html) — [原文直达](https://dyhlnkp.cn/p-126343-E4B8AAE7A88EE4B893E9A1B9E99984E58AA0E689A3E999A4E6808EE4B988E5A1ABE68AA5E99984E6ADA5E9AAA4E59BBEE8A7A3.html)
-- [深圳市社保断缴了怎么办？不同户籍补缴方案实测](https://866zx.github.io/daily-life-guides/p-322098.html) — [原文直达](https://ezsnjlp.cn/p-129723-E6B7B1E59CB3E5B882E7A4BEE4BF9DE696ADE7BCB4E4BA86E6808EE4B988E58A9E.html)
-- [医保个人账户家人共济怎么用？三大误区与实操避坑指南](https://866zx.github.io/daily-life-guides/p-321218.html) — [原文直达](https://kqhwd.cn/p-128626-E58CBBE4BF9DE4B8AAE4BABAE8B4A6E688B7E5AEB6E4BABAE585B1E6B58EE6808EE4B988E794A8.html)
 
 ## 全网合作新站与专题索引
 
@@ -78,7 +78,7 @@
 - [美国队长1口碑评分与争议焦点完整梳理](http://wen.pkwtfy.cn/p-87319-f2-E7BE8EE59BBDE9989FE995BF1E981BFE59D91E8A681E782B9.html)
 - [苗阜王声相声大全是什么类型的艺术表演](http://wen.tvxwxq.cn/p-87194-f2-E88B97E9989CE78E8BE5A3B0E79BB8E5A3B0E5A4A7E585A8E698AFE4BB80E4B988.html)
 - [量子纠缠通俗解释：两粒子的‘鬼魅’同步，不是灵异而是物理](http://wen.engfbu.cn/p-136601-E9878FE5AD90E7BAA0E7BCA0E9809AE4BF97E8A7A3E9878AE698AFE4BB80E4B988E6848FE6809D.html)
-- [撒贝宁是什么民族？揭秘央视主持人背后的文化根脉](http://wen.xgobab.cn/p-135549-E69292E8B49DE5AE81E698AFE4BB80E4B988E6B091E6978F.html)
+- [宝宝奶粉怎么选：避开营销陷阱，看懂配方表选对段数](http://wen.xgobab.cn/p-139404-E5AE9DE5AE9DE5A5B6E7B289E6808EE4B988E98089.html)
 - [《毛驴县令》发展脉络与近年关注度回顾：时间线与当下热议点](http://wen.lrnmvo.cn/p-123230-f2-E6AF9BE9A9B4E58EBFE4BBA4E698AFE4BB80E4B988E6848FE6809DE5B8B8E8A781E997AEE9A298.html)
 - [小井胡同选攻略与常见避坑指南](http://wen.vdmyyh.cn/p-86692-f2-E5B08FE4BA95E883A1E5908CE8AFA6E7BB86E8A7A3E69E90.html)
 
