@@ -8,26 +8,29 @@
 - [RSS Feed](https://866zx.github.io/daily-life-guides/rss.xml)
 
 ## Featured Pages
-- [微信、iPhone、安卓与宽带外设故障排查速查](https://866zx.github.io/daily-life-guides/ref-327909.html): 提供微信文件/语音、iOS 更新与系统数据、安卓/鸿蒙后台保活、宽带路由 DNS/光猫桥接以及蓝牙音频/打印机/U盘的实操解决指南。
-- [笔记本/外接键盘按键错乱与 NumLock 修复](https://866zx.github.io/daily-life-guides/ref-327907.html): 键盘突然“疯了”按字母出数字、WASD 和方向键对调或按键乱串，90% 不是键盘坏了，而是不小心误触了机械键盘或笔记本的**快捷模式切换组合键**（Fn+Num
-- [蓝牙耳机单边无声重新配对重置方法](https://866zx.github.io/daily-life-guides/ref-327906.html): 无线蓝牙耳机突然只有一边响（另一边无声），绝大多数不是喇叭坏了，而是**左右耳机之间的主副同步配对错乱**、充电盒触点氧化导致单耳彻底没电，或手机不小心调偏了“
-- [电脑频繁蓝屏硬件与驱动排查清单](https://866zx.github.io/daily-life-guides/ref-327905.html): 如果电脑蓝屏每次都报**同一个错误码和同一个 .sys 文件**，90% 是软件/驱动冲突；如果**每次蓝屏代码变来变去（一会 0x1A、一会 0x0A、一会 
-- [Windows C 盘爆满安全清理（不误删系统）](https://866zx.github.io/daily-life-guides/ref-327904.html): C 盘红条暴涨，80% 空间都被这 5 个隐形巨兽吃掉了：**微信/QQ 聊天默认存在 C 盘文档目录、十几个 GB 的休眠文件 hiberfil.sys、Wi
-- [U盘插入提示“需要格式化”先救数据指南](https://866zx.github.io/daily-life-guides/ref-327903.html): 插上 U 盘弹出“需要格式化”时，**第一铁律：绝对不要手快点击“格式化磁盘”**！它表示文件系统的引导分区表变成 RAW 损坏（多因未安全弹出直接拔盘），底层
-- [Windows 打印机显示“脱机”无法打印修复](https://866zx.github.io/daily-life-guides/ref-327902.html): 打印机开机绿灯亮着电脑却死活显示“脱机”，四大原因最常见：打印队列里卡了一张坏任务堵死了管道、误勾选了“脱机使用打印机”、无线/网络打印机路由器重分了新 IP（
-- [外接显示器提示无信号或黑屏排查指南](https://866zx.github.io/daily-life-guides/ref-327901.html): 外接显示器提示“无信号”，90% 是四个极其容易踩的硬件/设置坑：**台式机线插在了主板核显口而不是独立显卡口、显示器 OSD 信号源停留在另一个接口、笔记本 
-- [蓝牙耳机连上电脑无声音输出修复教程](https://866zx.github.io/daily-life-guides/ref-327898.html): 蓝牙耳机连上电脑却完全无声，或一进游戏/开语音瞬间音质掉成电话座机音，原因 99% 在 Windows 音频播放默认设备没切过来，以及蓝牙同时暴露了 **Ste
-- [Win10/11 局域网共享提示凭据错误修复](https://866zx.github.io/daily-life-guides/ref-327897.html): 输入了正确锁屏 PIN 码却永远提示“用户名或密码不正确”，95% 是因为你在共享端平时用的是 **PIN 码或微软在线账号登录**（SMB 共享不认 4 位 
-- [手机或电脑搜不到 5GHz WiFi 频段修复](https://866zx.github.io/daily-life-guides/ref-327895.html): 周围设备都连着 5G WiFi 唯独某台电脑或手机完全搜不到，95% 是这四个原因：**路由器 5G 信道自动漂到了设备不支持的信道（如 52~144 DFS 
-- [家用光猫改桥接模式路由器拨号全指南](https://866zx.github.io/daily-life-guides/ref-327894.html): 家用宽带默认是“光猫路由模式拨号 + 家里路由器再套一层 NAT”，光猫弱鸡 CPU 扛不住几十台智能家居连接极易高延迟断流；改成**光猫桥接 + 高性能主路由
-- [电脑提示 DNS 服务器未响应快速修复](https://866zx.github.io/daily-life-guides/ref-327893.html): 最典型症状是“**QQ/微信能正常发消息，但所有浏览器网页都打不开**”并提示“DNS 服务器未响应”；立刻把网卡 IPv4 DNS 手动改为稳定的公共 DNS
-- [WiFi 连上但无 Internet 访问全链路排查](https://866zx.github.io/daily-life-guides/ref-327892.html): 遇到“已连接但无 Internet 访问”，第一秒先拿手机看同 WiFi 下能不能上网：**全屋所有设备都断网** → 查光猫指示灯（红灯报修光纤）和路由器重启
-- [安卓手机 WiFi 频繁断流与自动切换修复](https://866zx.github.io/daily-life-guides/ref-327891.html): 手机连着满格 WiFi 却每隔几分钟断流卡一下，四大高频元凶依次为：**路由器开了“双频合一”导致手机在 2.4G 与 5G 之间反复横跳、手机“WLAN+/网
-- [手机 NFC 模拟门禁卡与加密卡失败排查](https://866zx.github.io/daily-life-guides/ref-327890.html): 手机 NFC 模拟门禁卡失败九成是因为小区使用的是**全扇区加密 IC 卡（或老旧 125kHz 低频 ID 卡，手机硬件不支持）**；正规零风险方案是在手机钱
-- [安卓/鸿蒙后台应用频繁被杀保活设置](https://866zx.github.io/daily-life-guides/ref-327889.html): 国产安卓/鸿蒙系统为了极致省电，默认对大多数非头部软件实行激进后台查杀策略；想让微信、钉钉、听歌、健身或健康监测 App 在息屏后永不掉线，只需完成“**电池无
-- [安卓/鸿蒙 APK 安装包解析程序包出错修复](https://866zx.github.io/daily-life-guides/ref-327888.html): 提示“解析软件包时出现问题”说明系统安装包解析器无法读取该 APK 的签名或清单，最常见原因是**安装包下载中途残缺损坏、老手机安卓版本太低/新机拒装 32 位
-- [iPhone 应用打开即闪退与内存排查修复](https://866zx.github.io/daily-life-guides/ref-327887.html): iPhone 单个软件秒退多因安装包在更新时损坏或旧版不兼容新 iOS；如果**所有第三方软件统统打开秒退**，99% 是机身存储空间彻底写满到 0 字节导致系
-- [iPhone 连接 CarPlay 频繁断连或黑屏修复](https://866zx.github.io/daily-life-guides/ref-327886.html): CarPlay 频繁断连或黑屏 80% 栽在两处：有线连接用了非数据/劣质长充电线（或尾插进灰松动），无线 CarPlay 则是手机连着行车记录仪 WiFi 抢
+- [去银行新办一张储蓄卡被拒或要求提供社保/租房证明怎么准备](https://866zx.github.io/daily-life-guides/ref-331045.html): 为防范出租出借银行卡涉诈，各商业银行对新开Ⅰ类户均实行严格的尽职调查；提前备好本人实名手机与合理的本地工作、居住或就学辅助材料，可显著提高一次办卡成功率。
+- [Minecraft 报错 -1073740791 与 GLFW error 65542 驱动修复](https://866zx.github.io/daily-life-guides/ref-330934.html): 正版 Minecraft 启动报退出代码 -1073740791 或 GLFW error 65542（驱动不支持 OpenGL），几乎全因系统缺失完整显卡 O
+- [Win11 配置 Java/Node/Python 环境变量不生效或 PATH 截断冲突修复](https://866zx.github.io/daily-life-guides/ref-330859.html): Win11 配完 Java/Node/Python 环境变量仍不生效或命错旧版本，多因未重开终端、系统 PATH 优先级高于用户 PATH 遮蔽新路径，或误用 
+- [电脑睡眠后无法唤醒、黑屏风扇狂转或合盖掉电排查](https://866zx.github.io/daily-life-guides/ref-330781.html): 台式机睡眠后按键盘黑屏醒不来、风扇狂转，或轻薄本合盖装包发热掉电；根因集中在老 BIOS ACPI 睡眠表缺陷、Windows S0 现代待机后台联网唤醒、网卡
+- [Photoshop 画笔/橡皮擦圆形轮廓突然变成小十字准星或看不见光标修复](https://866zx.github.io/daily-life-guides/ref-330629.html): 在 Photoshop 里正修图，画笔和橡皮擦的圆圈轮廓突然凭空变成了一个极小的精密十字准星，怎么按 `[` 和 `]` 调大小都看不到圆圈边界？99% 只是手
+- [电视恢复出厂设置后看不了电视台和语音不能用怎么重新设置](https://866zx.github.io/daily-life-guides/ref-329962.html): 智能电视恢复指南出现「恢复出厂后找不到频道与语音重绑」（核心原理：恢复出厂设置会清空 WiFi 密码、遥控语音配对、HDMI 信号源记忆及已安装的视频 App，
+- [小鹏隐藏式门把手冬季冻住弹不出或蓝牙钥匙失灵怎么解决](https://866zx.github.io/daily-life-guides/ref-329737.html): 小鹏汽车 XPENG出现「隐藏式门把手卡滞与钥匙失灵」，核心判定为「冬季冻雨在隐藏式门把手缝隙结冰卡死弹出电机，或手机后台杀进程导致蓝牙无感解锁失效」。可先按步
+- [汽车故障码 P0962 压力电磁阀低电压怎么修](https://866zx.github.io/daily-life-guides/ref-329658.html): OBD-II 故障码 P0962 属于「变速箱油压电磁阀系统」，定义为「压力控制电磁阀 A 控制电路低电压」（ECU 判定条件：TCM 检测到主压力控制电磁阀 
+- [汽车故障码 P0499 怎么修](https://866zx.github.io/daily-life-guides/ref-329573.html): OBD-II 故障码 P0499 属于「EVAP 碳罐蒸发排放系统」，定义为「EVAP 通风阀控制电路高电压」（ECU 判定条件：ECU 检测到碳罐大气通风阀控
+- [汽车故障码 P025A 油泵控制模块怎么修](https://866zx.github.io/daily-life-guides/ref-329484.html): OBD-II 故障码 P025A 属于「燃油供给系统」，定义为「燃油泵控制模块电路开路」（ECU 判定条件：ECU 检测到至燃油泵控制模块（FPCM）的使能或通
+- [破壁机显示 E1 E2 或 E3 怎么解决](https://866zx.github.io/daily-life-guides/ref-329395.html): 九阳/美的破壁机显示 E1/E2/E3（杯盖磁控与防溢电极排查），核心原因为「杯盖磁控安全开关未对准手柄（E1/E2）、杯体底座触点进水或防溢电极脏污（E3）」
+- [老小区水压低燃气热水器打不着火怎么办](https://866zx.github.io/daily-life-guides/ref-329316.html): 燃气热水器出现「水压低打不着火增压方案」，核心判定为「入户自来水静动压过低导致水流量达不到燃气热水器最小启动流量（通常 2.5~3.0L/min）」。请先确保无
+- [洗衣机有异味发霉洗完衣服沾黑渣怎么彻底清理](https://866zx.github.io/daily-life-guides/ref-329237.html): 遇到家用洗衣机「异味霉斑桶自洁操作」问题（核心机理：长期低温快洗、洗衣液过量残留在内外桶夹层与门封胶圈滋生黑霉生物膜），建议优先按下方外部安全步骤排查「长期只用
+- [三菱电机空调显示 E6 通信故障怎么修](https://866zx.github.io/daily-life-guides/ref-329158.html): 三菱电机空调报 E6 指向「室内外机通信传输故障」（触发条件：三菱电机室内控制板与室外控制板之间 S1/S2/S3 通信链路中断）。建议优先排查「室内外机连接 
+- [美的空调显示 CL 清洗提示怎么消除](https://866zx.github.io/daily-life-guides/ref-329079.html): 美的空调面板显示 CL 属于「滤网清洗周期提醒」（机制：室内机累计运行满设定时长后触发定期滤网清洁提醒（Clean 缩写）），通常并非硬件故障。按对应维护或等待
+- [原神电脑端闪退与 DX11/着色器报错修复](https://866zx.github.io/daily-life-guides/ref-327875.html): 原神 PC 端使用 Unity DX11 引擎，启动白屏闪退或过图崩溃常见原因依次为：集显/独显切换异常、老版显卡驱动崩溃、安装目录含损坏资源包、内存/虚拟内存
+- [金额数字与 HTTP URL 提取正则表达式](https://866zx.github.io/daily-life-guides/ref-327801.html): 财务金额输入框校验用 ^(?:0|[1-9]\d*)(?:\.\d{1,2})?$（严格拒绝 0012、.5、12.345），文本抽取网址用 https?:\/
+- [MySQL ERROR 1055 ONLY_FULL_GROUP_BY 修复](https://866zx.github.io/daily-life-guides/ref-327764.html): MySQL 5.7.5+ 默认启用 ONLY_FULL_GROUP_BY 严格模式，禁止 SELECT 列表中出现既不在 GROUP BY 里、也未用聚合函数（
+- [应用程序无法正常启动 0xc0000142 修复](https://866zx.github.io/daily-life-guides/ref-327723.html): 0xc0000142（STATUS_DLL_INIT_FAILED）表示程序加载某个依赖 DLL 时其初始化函数返回失败，常见于安装路径含中文字符、注册表 Ap
+- [银行卡单笔转账限额 vs 手机银行限额 vs 微信限额三者区别](https://866zx.github.io/daily-life-guides/ref-331044.html): 很多人在手机银行把限额调到了 20 万，却在微信付 1.5 万时依然报错超限，原因是资金流经三道独立阀门，只要任意一道阀门偏小就会拦截交易。
+- [巴黎签下哈兰德可能性多大怎么选：转会概率与球队需求深度分析](https://866zx.github.io/daily-life-guides/p-328605.html): 巴黎签下哈兰德可能性多大怎么选，关键取决于巴黎俱乐部的薪资结构、欧冠战术需求以及哈兰德的个人意愿。本文从合同期限、薪资体系、竞争对手等维度实证分析，帮助你快速判
+- [巴黎签下哈兰德可能性多大怎么解决：财务与竞技的双重死结](https://866zx.github.io/daily-life-guides/p-328699.html): 巴黎签下哈兰德可能性多大怎么解决？现实是零。2025年夏窗，皇马已锁定这位挪威前锋，曼城索要1.8亿欧元违约金且拒绝谈判。大巴黎财政公平法案（FFP）红线与阵容
+- [歼-35ae外贸受关注，隐身与成本平衡难题怎么解决？](https://866zx.github.io/daily-life-guides/p-328783.html): 歼-35ae为何受外贸市场关注？其核心在于五代机标准下的性价比。作为中型隐身战机，它填补了F-35A在采购门槛上的空白。面对出口限制与技术保密的双重压力，解决方
 - [BLG联盟之夜荣耀时刻：电竞巅峰对决背后的荣耀与争议](https://866zx.github.io/daily-life-guides/p-327929.html): BLG联盟之夜荣耀时刻指2024年BLG战队在季后赛舞台上展现的高光时刻，具体表现为关键局中选手通过精准的操作和团队配合逆转局势，成为球迷热议的焦点。该时刻不仅
 - [BLG全员当选年度最佳阵容：含金量与背后逻辑深度解析](https://866zx.github.io/daily-life-guides/p-328201.html): BLG战队全员当选年度最佳阵容是LPL赛区近两年一度的热门话题。这背后既有战队整体实力的提升，也与评选规则、明星效应密切相关。本文将从阵容构成、投票机制及行业趋
 - [BLG全员当选年度最佳阵容是什么时候揭晓的](https://866zx.github.io/daily-life-guides/p-328197.html): BLG全员当选年度最佳阵容是什么时候？该荣誉在2024年1月15日的LPL年度盛典上正式公布。这支战队凭借全年统治级表现，成为首个包揽所有个人奖项的队伍，标志着
@@ -35,6 +38,3 @@
 - [禁闭岛真相：揭秘这部悬疑电影的核心设定与争议点](https://866zx.github.io/daily-life-guides/p-324996.html): 禁闭岛真相到底是什么？这部2019年上映的韩国悬疑电影，其核心在于揭示了一个名为‘禁闭岛’的特殊监狱系统。影片通过囚犯间的心理博弈与系统漏洞，探讨了人性在极端环
 - [东京女子图鉴志野：从陪酒女到店长的真实职场进阶](https://866zx.github.io/daily-life-guides/p-324807.html): 在《东京女子图鉴》中，志野并非简单的陪酒符号，而是秋叶原深夜娱乐业的高阶从业者。她以店长身份登场，精通客户心理与资源置换，其职业路径揭示了日本风俗行业真实的晋升
 - [carmen卡萌酱：从虚拟形象到商业IP的运营逻辑拆解](https://866zx.github.io/daily-life-guides/p-324800.html): 很多人误以为「carmen卡萌酱」仅是普通的二次元插画师，实则其背后是一套成熟的虚拟偶像商业化体系。作为早期入局的创作者，我观察到其成功并非依赖单一画风，而是精
-- [东京女子图鉴第三弹：被误读的职场续作与真实困境](https://866zx.github.io/daily-life-guides/p-324363.html): 「东京女子图鉴」第三弹并非独立新剧，而是2018年播出的特别篇《东京女子图鉴 2020》。它延续了前作的叙事逻辑，但视角从单纯的物质攀比转向更复杂的中年危机。这
-- [阳光房隔热膜怎么选：避坑指南与核心参数全解析](https://866zx.github.io/daily-life-guides/p-324164.html): 阳光房隔热膜怎么选直接关系到夏季室内温度与长期使用成本。本文聚焦低透射率、多层镀膜工艺与抗老化性能三大核心参数，对比市面主流钢化夹层与溅射镀膜产品，帮助您在预算
-- [Carmen是什么牌子？揭秘小众设计师品牌与常见误区](https://866zx.github.io/daily-life-guides/p-324123.html): 很多人问Carmen是什么牌子，其实它并非大众熟知的国际一线大牌，而是指代多个同名或近似名称的小众设计品牌。最常见的是主打法式优雅的女装品牌Carmen Mar
