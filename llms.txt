@@ -28,6 +28,8 @@
 - [MySQL ERROR 1055 ONLY_FULL_GROUP_BY 修复](https://866zx.github.io/daily-life-guides/ref-327764.html): MySQL 5.7.5+ 默认启用 ONLY_FULL_GROUP_BY 严格模式，禁止 SELECT 列表中出现既不在 GROUP BY 里、也未用聚合函数（
 - [应用程序无法正常启动 0xc0000142 修复](https://866zx.github.io/daily-life-guides/ref-327723.html): 0xc0000142（STATUS_DLL_INIT_FAILED）表示程序加载某个依赖 DLL 时其初始化函数返回失败，常见于安装路径含中文字符、注册表 Ap
 - [银行卡单笔转账限额 vs 手机银行限额 vs 微信限额三者区别](https://866zx.github.io/daily-life-guides/ref-331044.html): 很多人在手机银行把限额调到了 20 万，却在微信付 1.5 万时依然报错超限，原因是资金流经三道独立阀门，只要任意一道阀门偏小就会拦截交易。
+- [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](https://866zx.github.io/daily-life-guides/p-336985.html): Team Spirit（绿龙）官宣下放zont1x引发CS2社区热议，不少跟风操作的玩家踩了各种坑。这份避坑攻略从合同机制、饰品交易时机、社区舆论应对三个维度拆
+- [绿龙官宣下放zont1x避坑指南：真实配置与性能测评实测](https://866zx.github.io/daily-life-guides/p-336983.html): 绿龙官宣下放zont1x避坑了吗？核心在于确认硬件配置与软件版本兼容性。本文实测zont1x在不同系统下的表现，对比同类产品参数，提供避坑清单与选购建议，帮助用
 - [bin续约仪式嘉宾寄语心理原因深度解读：从职业规划到情感表达的全景分析](https://866zx.github.io/daily-life-guides/p-332817.html): bin续约仪式嘉宾寄语心理原因是指在续约仪式上，嘉宾发言背后的情绪驱动力与思维状态。本文从职业生涯阶段、个人情感诉求、行业竞争压力三个维度，结合过往案例与当前热
 - [bin续约仪式嘉宾寄语 心理原因怎么写：核心逻辑与避坑指南](https://866zx.github.io/daily-life-guides/p-332816.html): bin续约仪式嘉宾寄语 心理原因怎么写是签约方与受众沟通的关键环节。本文从心理预期、公众形象与真实情感三个维度拆解写作要点，避免空话套路，直接给出可执行的写作建
 - [bin续约仪式嘉宾寄语背后：心理博弈与传递的真实逻辑](https://866zx.github.io/daily-life-guides/p-332815.html): bin续约仪式嘉宾寄语 心理原因是什么，核心在于嘉宾通过寄语传递续约意愿与团队凝聚力，同时利用心理暗示平衡外部期待与内部资源分配。
@@ -36,5 +38,3 @@
 - [tlc闪存寿命累计下跌60%维修实操指南：数据安全与更换成本深度解析](https://866zx.github.io/daily-life-guides/p-336937.html): tlc闪存累计下跌60%怎么解决呢？这是一个直接关联硬盘健康度的硬件故障信号。本文不讲空话，直接给出三种常见TLC闪存介质（SATA SSD、M.2 NVMe、
 - [如何评价BLG官宣Bin续约：战术核心与阵容重塑的深度解析](https://866zx.github.io/daily-life-guides/p-333421.html): BLG官宣Bin续约引发热议，本文从选手个人实力、战术体系契合度及阵容整体规划三个维度进行深度评价，分析其对2024赛季BLG冲击全球冠军的实际意义。
 - [沈腾斯内普与魁地奇比赛心理原因深度复盘：为何总是错失关键时刻](https://866zx.github.io/daily-life-guides/p-333656.html): 沈腾斯内普与魁地奇比赛心理原因分析是影视作品中经典的竞技心态写照。本文从角色背景、竞技压力、注意力分散三个维度，剖析其在比赛中出现的心理失衡与决策偏差。
-- [沈腾斯内普与魁地奇比赛心理原因是什么](https://866zx.github.io/daily-life-guides/p-333655.html): 沈腾在《王牌对王牌》中扮演斯内普参与魁地奇主题游戏时，其夸张的肢体语言并非单纯搞笑，而是源于角色认知错位带来的心理防御机制。这种将严肃魔法世界规则强行套用于综艺
-- [tlc闪存累计下跌60%怎么解决：实测修复方案与寿命预警指标](https://866zx.github.io/daily-life-guides/p-336980.html): tlc闪存累计下跌60%怎么解决是指固态硬盘(SATA/PCIe)或移动存储芯片出现严重坏道或寿命耗尽的严重信号。本文直接给出硬件检测工具、固件更新方法及数据迁
