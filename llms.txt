@@ -25,9 +25,9 @@
 - [美的空调显示 CL 清洗提示怎么消除](https://866zx.github.io/daily-life-guides/ref-329079.html): 美的空调面板显示 CL 属于「滤网清洗周期提醒」（机制：室内机累计运行满设定时长后触发定期滤网清洁提醒（Clean 缩写）），通常并非硬件故障。按对应维护或等待
 - [原神电脑端闪退与 DX11/着色器报错修复](https://866zx.github.io/daily-life-guides/ref-327875.html): 原神 PC 端使用 Unity DX11 引擎，启动白屏闪退或过图崩溃常见原因依次为：集显/独显切换异常、老版显卡驱动崩溃、安装目录含损坏资源包、内存/虚拟内存
 - [金额数字与 HTTP URL 提取正则表达式](https://866zx.github.io/daily-life-guides/ref-327801.html): 财务金额输入框校验用 ^(?:0|[1-9]\d*)(?:\.\d{1,2})?$（严格拒绝 0012、.5、12.345），文本抽取网址用 https?:\/
-- [MySQL ERROR 1055 ONLY_FULL_GROUP_BY 修复](https://866zx.github.io/daily-life-guides/ref-327764.html): MySQL 5.7.5+ 默认启用 ONLY_FULL_GROUP_BY 严格模式，禁止 SELECT 列表中出现既不在 GROUP BY 里、也未用聚合函数（
 - [应用程序无法正常启动 0xc0000142 修复](https://866zx.github.io/daily-life-guides/ref-327723.html): 0xc0000142（STATUS_DLL_INIT_FAILED）表示程序加载某个依赖 DLL 时其初始化函数返回失败，常见于安装路径含中文字符、注册表 Ap
 - [银行卡单笔转账限额 vs 手机银行限额 vs 微信限额三者区别](https://866zx.github.io/daily-life-guides/ref-331044.html): 很多人在手机银行把限额调到了 20 万，却在微信付 1.5 万时依然报错超限，原因是资金流经三道独立阀门，只要任意一道阀门偏小就会拦截交易。
+- [Minecraft 正版启动报错 Exit Code 1 与 Java 版本冲突修复](https://866zx.github.io/daily-life-guides/ref-330933.html): 正版 Minecraft Java 版崩溃报退出代码 1（Exit Code 1），核心根因依次为 Java 版本不匹配（1.20.5+ 需 Java 21，1
 - [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](https://866zx.github.io/daily-life-guides/p-336985.html): Team Spirit（绿龙）官宣下放zont1x引发CS2社区热议，不少跟风操作的玩家踩了各种坑。这份避坑攻略从合同机制、饰品交易时机、社区舆论应对三个维度拆
 - [绿龙官宣下放zont1x避坑指南：真实配置与性能测评实测](https://866zx.github.io/daily-life-guides/p-336983.html): 绿龙官宣下放zont1x避坑了吗？核心在于确认硬件配置与软件版本兼容性。本文实测zont1x在不同系统下的表现，对比同类产品参数，提供避坑清单与选购建议，帮助用
 - [bin续约仪式嘉宾寄语心理原因深度解读：从职业规划到情感表达的全景分析](https://866zx.github.io/daily-life-guides/p-332817.html): bin续约仪式嘉宾寄语心理原因是指在续约仪式上，嘉宾发言背后的情绪驱动力与思维状态。本文从职业生涯阶段、个人情感诉求、行业竞争压力三个维度，结合过往案例与当前热
