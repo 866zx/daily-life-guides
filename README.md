@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-27**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-28**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
@@ -76,7 +76,7 @@
 - [艾尔登法环全攻略：核心地图、BOSS与流派完整解析](http://wen.edatyu.cn/p-153444-E889BEE5B094E799BBE6B395E78EAFE585A8E694BBE795A5.html)
 - [婚前试爱床戏避坑要点与代表作品评析](http://wen.xmysed.cn/p-87440-f2-E5A99AE5898DE8AF95E788B1E5BA8AE6888FE981BFE59D91E8A681E782B9.html)
 - [美国队长1口碑评分与争议焦点完整梳理](http://wen.pkwtfy.cn/p-87319-f2-E7BE8EE59BBDE9989FE995BF1E981BFE59D91E8A681E782B9.html)
-- [苗阜王声相声大全是什么类型的艺术表演](http://wen.tvxwxq.cn/p-87194-f2-E88B97E9989CE78E8BE5A3B0E79BB8E5A3B0E5A4A7E585A8E698AFE4BB80E4B988.html)
+- [禀赋效应是什么意思：定义、特征与常见误区全解析](http://wen.tvxwxq.cn/p-161668-E7A680E8B58BE69588E5BA94E698AFE4BB80E4B988E6848FE6809D.html)
 - [精神内耗会不会对身体有影响？看看皮质醇和免疫数据怎么说](http://wen.engfbu.cn/p-153553-E7B2BEE7A59EE58685E88097E4BC9AE4B88DE4BC9AE5AFB9E8BAABE4BD93E69C89E5BDB1E5938D.html)
 - [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](http://wen.xgobab.cn/p-152831-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E694BBE795A5.html)
 - [《毛驴县令》发展脉络与近年关注度回顾：时间线与当下热议点](http://wen.lrnmvo.cn/p-123230-f2-E6AF9BE9A9B4E58EBFE4BBA4E698AFE4BB80E4B988E6848FE6809DE5B8B8E8A781E997AEE9A298.html)
