@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-28**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-29**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
@@ -37,6 +37,7 @@
 - [bin续约仪式嘉宾寄语心理原因深度解读：从职业规划到情感表达的全景分析](https://866zx.github.io/daily-life-guides/p-332817.html) — [原文直达](http://wen.ucibwv.cn/p-145595-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988E6848FE6809D.html)
 - [bin续约仪式嘉宾寄语 心理原因怎么写：核心逻辑与避坑指南](https://866zx.github.io/daily-life-guides/p-332816.html) — [原文直达](http://wen.sxntmg.cn/p-145596-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E6808EE4B988E58699.html)
 - [bin续约仪式嘉宾寄语背后：心理博弈与传递的真实逻辑](https://866zx.github.io/daily-life-guides/p-332815.html) — [原文直达](http://wen.ucibwv.cn/p-145597-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
+- [现场直击美对古巴军事打击：避坑视频真实拍摄与分析实录](https://866zx.github.io/daily-life-guides/p-345958.html) — [原文直达](https://ndgmrcm.cn/p-165989-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E8A786E9A291.html)
 - [现场直击美对古巴军事打击 避坑者：识别虚假战报的3个硬指标](https://866zx.github.io/daily-life-guides/p-345832.html) — [原文直达](https://wtwfciv.cn/p-165990-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E88085.html)
 - [现场直击美对古巴军事打击避坑中国：地缘博弈下的真实情报](https://866zx.github.io/daily-life-guides/p-345831.html) — [原文直达](https://wtwfciv.cn/p-165988-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E4B8ADE59BBD.html)
 - [大尊搜魂秦牧遭反噬心理原因是什么?牧神记深度拆解](https://866zx.github.io/daily-life-guides/p-340988.html) — [原文直达](https://cormp.cn/p-159919-E5A4A7E5B08AE6909CE9AD82E7A7A6E789A7E981ADE58F8DE599ACE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
@@ -47,7 +48,6 @@
 - [局部暴雪来了心理原因有哪些：气候突变与人群情绪的交互分析](https://866zx.github.io/daily-life-guides/p-337450.html) — [原文直达](https://cormp.cn/p-152825-E5B180E983A8E69AB4E99BAAE69DA5E4BA86E5BF83E79086E58E9FE59BA0E69C89E593AAE4BA9B.html)
 - [如何评价BLG官宣Bin续约：战术核心与阵容重塑的深度解析](https://866zx.github.io/daily-life-guides/p-333421.html) — [原文直达](https://cormp.cn/p-147238-E5A682E4BD95E8AF84E4BBB7blgE5AE98E5AEA3binE7BBADE7BAA6E694BBE795A5E69C80E696B0.html)
 - [沈腾斯内普与魁地奇比赛心理原因深度复盘：为何总是错失关键时刻](https://866zx.github.io/daily-life-guides/p-333656.html) — [原文直达](https://ullevam.cn/p-147970-E6B288E885BEE696AFE58685E699AEE4B88EE9AD81E59CB0E5A587E6AF94E8B59BE5BF83E79086E58E9FE59BA0E58886E69E90.html)
-- [沈腾斯内普与魁地奇比赛心理原因是什么](https://866zx.github.io/daily-life-guides/p-333655.html) — [原文直达](https://iaqfylu.cn/p-147969-E6B288E885BEE696AFE58685E699AEE4B88EE9AD81E59CB0E5A587E6AF94E8B59BE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 
 ## 全网合作新站与专题索引
 
