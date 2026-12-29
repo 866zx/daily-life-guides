@@ -47,7 +47,7 @@
 - [tlc闪存寿命累计下跌60%维修实操指南：数据安全与更换成本深度解析](https://866zx.github.io/daily-life-guides/p-336937.html) — [原文直达](https://cormp.cn/p-152823-tlcE997AAE5AD98E7B4AFE8AEA1E4B88BE8B78C60E6808EE4B988E8A7A3E586B3E591A2.html)
 - [局部暴雪来了心理原因有哪些：气候突变与人群情绪的交互分析](https://866zx.github.io/daily-life-guides/p-337450.html) — [原文直达](https://cormp.cn/p-152825-E5B180E983A8E69AB4E99BAAE69DA5E4BA86E5BF83E79086E58E9FE59BA0E69C89E593AAE4BA9B.html)
 - [如何评价BLG官宣Bin续约：战术核心与阵容重塑的深度解析](https://866zx.github.io/daily-life-guides/p-333421.html) — [原文直达](https://cormp.cn/p-147238-E5A682E4BD95E8AF84E4BBB7blgE5AE98E5AEA3binE7BBADE7BAA6E694BBE795A5E69C80E696B0.html)
-- [沈腾斯内普与魁地奇比赛心理原因深度复盘：为何总是错失关键时刻](https://866zx.github.io/daily-life-guides/p-333656.html) — [原文直达](https://ullevam.cn/p-147970-E6B288E885BEE696AFE58685E699AEE4B88EE9AD81E59CB0E5A587E6AF94E8B59BE5BF83E79086E58E9FE59BA0E58886E69E90.html)
+- [谷歌重置Gemini额度怎么办？常见误区与实操解决方案](https://866zx.github.io/daily-life-guides/p-347367.html) — [原文直达](https://ltpemhs.cn/p-169101-E8B0B7E6AD8CE9878DE7BDAEgeminiE9A29DE5BAA6E6808EE4B988E58A9E.html)
 
 ## 全网合作新站与专题索引
 
@@ -76,8 +76,8 @@
 - [艾尔登法环全攻略：核心地图、BOSS与流派完整解析](http://wen.edatyu.cn/p-153444-E889BEE5B094E799BBE6B395E78EAFE585A8E694BBE795A5.html)
 - [婚前试爱床戏避坑要点与代表作品评析](http://wen.xmysed.cn/p-87440-f2-E5A99AE5898DE8AF95E788B1E5BA8AE6888FE981BFE59D91E8A681E782B9.html)
 - [美国队长1口碑评分与争议焦点完整梳理](http://wen.pkwtfy.cn/p-87319-f2-E7BE8EE59BBDE9989FE995BF1E981BFE59D91E8A681E782B9.html)
-- [TVXWXQ问答攻略专题首页](http://wen.tvxwxq.cn/)
-- [sk集团离婚判决金额真实拆解：涉资1.2亿背后的财产分割细节](http://wen.engfbu.cn/p-153556-skE99B86E59BA2E7A6BBE5A99AE588A4E4BA86E5A49AE5B091E992B1.html)
+- [寒潮将带来大范围降温心理原因是：为何骤冷易引发情绪低谷](http://wen.tvxwxq.cn/p-168576-E5AF92E6BDAEE5B086E5B8A6E69DA5E5A4A7E88C83E59BB4E9998DE6B8A9E5BF83E79086E58E9FE59BA0E698AF.html)
+- [SK集团会长崔泰源离婚事件背后的法律与社会争议：从财产分割到公众舆论的全景解读](http://wen.engfbu.cn/p-153554-skE99B86E59BA2E4BC9AE995BFE5B494E6B3B0E6BA90E7A6BBE5A99AE5B08FE4B889.html)
 - [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](http://wen.xgobab.cn/p-152831-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E694BBE795A5.html)
 - [《毛驴县令》发展脉络与近年关注度回顾：时间线与当下热议点](http://wen.lrnmvo.cn/p-123230-f2-E6AF9BE9A9B4E58EBFE4BBA4E698AFE4BB80E4B988E6848FE6809DE5B8B8E8A781E997AEE9A298.html)
 - [小井胡同选攻略与常见避坑指南](http://wen.vdmyyh.cn/p-86692-f2-E5B08FE4BA95E883A1E5908CE8AFA6E7BB86E8A7A3E69E90.html)
