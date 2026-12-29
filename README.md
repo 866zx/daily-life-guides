@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-29**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-30**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
