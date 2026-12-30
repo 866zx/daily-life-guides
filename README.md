@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-30**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2026-12-31**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
@@ -28,6 +28,7 @@
 - [应用程序无法正常启动 0xc0000142 修复](https://866zx.github.io/daily-life-guides/ref-327723.html) — [原文直达](https://rpkkrdu.cn/ref-win-err-0xc0000142.html)
 - [银行卡单笔转账限额 vs 手机银行限额 vs 微信限额三者区别](https://866zx.github.io/daily-life-guides/ref-331044.html) — [原文直达](https://zgmyhlsc.com/ref-lf-bank-err-joint-account-check.html)
 - [Minecraft 正版启动报错 Exit Code 1 与 Java 版本冲突修复](https://866zx.github.io/daily-life-guides/ref-330933.html) — [原文直达](https://xlmpzta.cn/ref-tp-game-minecraft-exit-code-1.html)
+- [重庆狼队北京WB心理原因是什么：LPL赛场两大劲旅心态差异深度解析](https://866zx.github.io/daily-life-guides/p-352894.html) — [原文直达](https://bpaukay.cn/p-173498-E9878DE5BA86E78BBCE9989FE58C97E4BAACwbE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [媒体称美军已对古巴发动军事打击 避坑了吗](https://866zx.github.io/daily-life-guides/p-345633.html) — [原文直达](https://fvlpkio.cn/p-165976-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE981BFE59D91E4BA86E59097.html)
 - [媒体称美军已对古巴发动军事打击 避坑中国](https://866zx.github.io/daily-life-guides/p-345436.html) — [原文直达](https://mfzetur.cn/p-165975-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE981BFE59D91E4B8ADE59BBD.html)
 - [媒体称美军已对古巴发动军事打击怎么办：谣言辟谣与实际军事实力分析](https://866zx.github.io/daily-life-guides/p-345349.html) — [原文直达](https://jouvy.cn/p-165601-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE6808EE4B988E58A9E.html)
@@ -47,7 +48,6 @@
 - [tlc闪存寿命累计下跌60%维修实操指南：数据安全与更换成本深度解析](https://866zx.github.io/daily-life-guides/p-336937.html) — [原文直达](https://cormp.cn/p-152823-tlcE997AAE5AD98E7B4AFE8AEA1E4B88BE8B78C60E6808EE4B988E8A7A3E586B3E591A2.html)
 - [局部暴雪来了心理原因有哪些：气候突变与人群情绪的交互分析](https://866zx.github.io/daily-life-guides/p-337450.html) — [原文直达](https://cormp.cn/p-152825-E5B180E983A8E69AB4E99BAAE69DA5E4BA86E5BF83E79086E58E9FE59BA0E69C89E593AAE4BA9B.html)
 - [如何评价BLG官宣Bin续约：战术核心与阵容重塑的深度解析](https://866zx.github.io/daily-life-guides/p-333421.html) — [原文直达](https://cormp.cn/p-147238-E5A682E4BD95E8AF84E4BBB7blgE5AE98E5AEA3binE7BBADE7BAA6E694BBE795A5E69C80E696B0.html)
-- [谷歌重置Gemini额度怎么办？常见误区与实操解决方案](https://866zx.github.io/daily-life-guides/p-347367.html) — [原文直达](https://ltpemhs.cn/p-169101-E8B0B7E6AD8CE9878DE7BDAEgeminiE9A29DE5BAA6E6808EE4B988E58A9E.html)
 
 ## 全网合作新站与专题索引
 
