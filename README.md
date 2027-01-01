@@ -28,6 +28,9 @@
 - [应用程序无法正常启动 0xc0000142 修复](https://866zx.github.io/daily-life-guides/ref-327723.html) — [原文直达](https://rpkkrdu.cn/ref-win-err-0xc0000142.html)
 - [银行卡单笔转账限额 vs 手机银行限额 vs 微信限额三者区别](https://866zx.github.io/daily-life-guides/ref-331044.html) — [原文直达](https://zgmyhlsc.com/ref-lf-bank-err-joint-account-check.html)
 - [Minecraft 正版启动报错 Exit Code 1 与 Java 版本冲突修复](https://866zx.github.io/daily-life-guides/ref-330933.html) — [原文直达](https://xlmpzta.cn/ref-tp-game-minecraft-exit-code-1.html)
+- [格瑞的过去全是刀子，心理创伤叙事为何让人上头](https://866zx.github.io/daily-life-guides/p-357313.html) — [原文直达](https://bnevegr.cn/p-179401-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E58E9FE59BA0E698AF.html)
+- [格瑞的过去全是刀子心理学原因是什么：揭秘该作品中隐藏的创伤投射与叙事逻辑](https://866zx.github.io/daily-life-guides/p-357312.html) — [原文直达](https://cormp.cn/p-179402-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E5ADA6E58E9FE59BA0E698AFE4BB80E4B988.html)
+- [格瑞的过去全是刀子：心理创伤的真实成因与自我和解之路](https://866zx.github.io/daily-life-guides/p-357311.html) — [原文直达](https://cormp.cn/p-179400-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [黄霄云开嗓把我送回索拉里斯：原因分析与解决办法](https://866zx.github.io/daily-life-guides/p-356275.html) — [原文直达](https://iaqfylu.cn/p-177944-E9BB84E99C84E99BB2E5BC80E59793E68A8AE68891E98081E59B9EE7B4A2E68B89E9878CE696AFE6808EE4B988E8A7A3E586B3E591A2.html)
 - [黄霄云开嗓《把我送回索拉里斯》：心理暗线与歌剧张力的真实解读](https://866zx.github.io/daily-life-guides/p-356270.html) — [原文直达](https://kmwht.cn/p-177942-E9BB84E99C84E99BB2E5BC80E59793E68A8AE68891E98081E59B9EE7B4A2E68B89E9878CE696AFE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [黄霄云开嗓把我送回索拉利斯攻略：听感与系统体验全拆解](https://866zx.github.io/daily-life-guides/p-356269.html) — [原文直达](https://ezsnjlp.cn/p-177943-E9BB84E99C84E99BB2E5BC80E59793E68A8AE68891E98081E59B9EE7B4A2E68B89E9878CE696AFE694BBE795A5.html)
@@ -45,9 +48,6 @@
 - [现场直击美对古巴军事打击：避坑视频真实拍摄与分析实录](https://866zx.github.io/daily-life-guides/p-345958.html) — [原文直达](https://ndgmrcm.cn/p-165989-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E8A786E9A291.html)
 - [现场直击美对古巴军事打击 避坑者：识别虚假战报的3个硬指标](https://866zx.github.io/daily-life-guides/p-345832.html) — [原文直达](https://wtwfciv.cn/p-165990-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E88085.html)
 - [现场直击美对古巴军事打击避坑中国：地缘博弈下的真实情报](https://866zx.github.io/daily-life-guides/p-345831.html) — [原文直达](https://wtwfciv.cn/p-165988-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E4B8ADE59BBD.html)
-- [大尊搜魂秦牧遭反噬心理原因是什么?牧神记深度拆解](https://866zx.github.io/daily-life-guides/p-340988.html) — [原文直达](https://cormp.cn/p-159919-E5A4A7E5B08AE6909CE9AD82E7A7A6E789A7E981ADE58F8DE599ACE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
-- [大尊搜魂秦牧遭反噬心理学原因深度解析：权力错位与人格崩塌的双重博弈](https://866zx.github.io/daily-life-guides/p-340986.html) — [原文直达](https://jouvy.cn/p-159920-E5A4A7E5B08AE6909CE9AD82E7A7A6E789A7E981ADE58F8DE599ACE5BF83E79086E5ADA6E58E9FE59BA0E698AFE4BB80E4B988.html)
-- [tlc闪存累计下跌60%怎么解决方法？真实体验与恢复实测全拆解](https://866zx.github.io/daily-life-guides/p-336961.html) — [原文直达](https://kqhwd.cn/p-152826-tlcE997AAE5AD98E7B4AFE8AEA1E4B88BE8B78C60E6808EE4B988E8A7A3E586B3E696B9E6B395.html)
 
 ## 全网合作新站与专题索引
 
@@ -76,9 +76,9 @@
 - [艾尔登法环全攻略：核心地图、BOSS与流派完整解析](http://wen.edatyu.cn/p-153444-E889BEE5B094E799BBE6B395E78EAFE585A8E694BBE795A5.html)
 - [婚前试爱床戏避坑要点与代表作品评析](http://wen.xmysed.cn/p-87440-f2-E5A99AE5898DE8AF95E788B1E5BA8AE6888FE981BFE59D91E8A681E782B9.html)
 - [美国队长1口碑评分与争议焦点完整梳理](http://wen.pkwtfy.cn/p-87319-f2-E7BE8EE59BBDE9989FE995BF1E981BFE59D91E8A681E782B9.html)
-- [情侣冷战多久算感情变淡的原因：72小时临界点解析](http://wen.tvxwxq.cn/p-174986-E68385E4BEA3E586B7E68898E5A49AE4B985E7AE97E6849FE68385E58F98E6B7A1E79A84E58E9FE59BA0.html)
-- [224是什么意思：摄影参数与显示规格的完整解读](http://wen.engfbu.cn/p-138725-224E698AFE4BB80E4B988E6848FE6809D.html)
+- [为什么连不起家里的wifi：信号弱、频段冲突、设备限制三大原因实测排查](http://wen.tvxwxq.cn/p-179396-E4B8BAE4BB80E4B988E8BF9EE4B88DE8B5B7E5AEB6E9878CE79A84wifi.html)
+- [ENGFBU问答攻略专题首页](http://wen.engfbu.cn/)
 - [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](http://wen.xgobab.cn/p-152831-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E694BBE795A5.html)
-- [情侣冷战三天正常吗：三天界限与情感修复的实操指南](http://wen.lrnmvo.cn/p-174739-E68385E4BEA3E586B7E68898E4B889E5A4A9E6ADA3E5B8B8E59097.html)
+- [小红书视频的好是什么意思：从算法逻辑到内容质量的真实解读](http://wen.lrnmvo.cn/p-178862-E5B08FE7BAA2E4B9A6E8A786E9A291E79A84E5A5BDE698AFE4BB80E4B988E6848FE6809D.html)
 - [小井胡同选攻略与常见避坑指南](http://wen.vdmyyh.cn/p-86692-f2-E5B08FE4BA95E883A1E5908CE8AFA6E7BB86E8A7A3E69E90.html)
 
