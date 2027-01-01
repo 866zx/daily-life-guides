@@ -1,6 +1,6 @@
 # 生活办事指南与高频避坑实操手册
 
-> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2027-01-01**）
+> 系统整理社保医保备案、公积金提取、出行办理、租房合同避坑与日常数码故障解决方法。（自动同步更新于 **2027-01-02**）
 
 - 在线网页版直达：**[https://866zx.github.io/daily-life-guides/](https://866zx.github.io/daily-life-guides/)**
 - 最新收录与新站导航：**[https://866zx.github.io/daily-life-guides/latest.html](https://866zx.github.io/daily-life-guides/latest.html)**
@@ -28,6 +28,7 @@
 - [应用程序无法正常启动 0xc0000142 修复](https://866zx.github.io/daily-life-guides/ref-327723.html) — [原文直达](https://rpkkrdu.cn/ref-win-err-0xc0000142.html)
 - [银行卡单笔转账限额 vs 手机银行限额 vs 微信限额三者区别](https://866zx.github.io/daily-life-guides/ref-331044.html) — [原文直达](https://zgmyhlsc.com/ref-lf-bank-err-joint-account-check.html)
 - [Minecraft 正版启动报错 Exit Code 1 与 Java 版本冲突修复](https://866zx.github.io/daily-life-guides/ref-330933.html) — [原文直达](https://xlmpzta.cn/ref-tp-game-minecraft-exit-code-1.html)
+- [ksg深圳dyg避坑指南：从选址到验收的实操细节与常见误区](https://866zx.github.io/daily-life-guides/p-358765.html) — [原文直达](https://safkvjq.cn/p-180795-ksgE6B7B1E59CB3dygE981BFE59D91E68C87E58D97.html)
 - [格瑞的过去全是刀子，心理创伤叙事为何让人上头](https://866zx.github.io/daily-life-guides/p-357313.html) — [原文直达](https://bnevegr.cn/p-179401-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E58E9FE59BA0E698AF.html)
 - [格瑞的过去全是刀子心理学原因是什么：揭秘该作品中隐藏的创伤投射与叙事逻辑](https://866zx.github.io/daily-life-guides/p-357312.html) — [原文直达](https://cormp.cn/p-179402-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E5ADA6E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [格瑞的过去全是刀子：心理创伤的真实成因与自我和解之路](https://866zx.github.io/daily-life-guides/p-357311.html) — [原文直达](https://cormp.cn/p-179400-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
@@ -42,12 +43,11 @@
 - [绿龙官宣下放zont1x避坑指南：真实配置与性能测评实测](https://866zx.github.io/daily-life-guides/p-336983.html) — [原文直达](http://wen.engfbu.cn/p-152830-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E4BA86E59097.html)
 - [内存市场反转买方开始出货怎么办？实战避坑与价格走势分析](https://866zx.github.io/daily-life-guides/p-340007.html) — [原文直达](https://ullevam.cn/p-158037-E58685E5AD98E5B882E59CBAE58F8DE8BDACE4B9B0E696B9E5BC80E5A78BE587BAE8B4A7E6808EE4B988E58A9E.html)
 - [燕云十六声一曲归听哭少东家攻略：关键剧情与通关要点解析](https://866zx.github.io/daily-life-guides/p-356256.html) — [原文直达](https://kmwht.cn/p-177935-E78795E4BA91E58D81E585ADE5A3B0E4B880E69BB2E5BD92E590ACE593ADE5B091E4B89CE5AEB6E694BBE795A5.html)
+- [KSG深圳DYG怎么选衣服？老玩家实测避坑指南](https://866zx.github.io/daily-life-guides/p-358900.html) — [原文直达](https://kmwht.cn/p-180608-ksgE6B7B1E59CB3dygE6808EE4B988E98089E8A1A3E69C8D.html)
 - [ksg深圳dyg攻略详解：核心要点与实战避坑全解析](https://866zx.github.io/daily-life-guides/p-358659.html) — [原文直达](https://lcnzwhk.cn/p-180607-ksgE6B7B1E59CB3dygE694BBE795A5E8AFA6E8A7A3.html)
 - [bin续约仪式嘉宾寄语心理原因深度解读：从职业规划到情感表达的全景分析](https://866zx.github.io/daily-life-guides/p-332817.html) — [原文直达](http://wen.ucibwv.cn/p-145595-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988E6848FE6809D.html)
 - [bin续约仪式嘉宾寄语 心理原因怎么写：核心逻辑与避坑指南](https://866zx.github.io/daily-life-guides/p-332816.html) — [原文直达](http://wen.sxntmg.cn/p-145596-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E6808EE4B988E58699.html)
 - [bin续约仪式嘉宾寄语背后：心理博弈与传递的真实逻辑](https://866zx.github.io/daily-life-guides/p-332815.html) — [原文直达](http://wen.ucibwv.cn/p-145597-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
-- [现场直击美对古巴军事打击：避坑视频真实拍摄与分析实录](https://866zx.github.io/daily-life-guides/p-345958.html) — [原文直达](https://ndgmrcm.cn/p-165989-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E8A786E9A291.html)
-- [现场直击美对古巴军事打击 避坑者：识别虚假战报的3个硬指标](https://866zx.github.io/daily-life-guides/p-345832.html) — [原文直达](https://wtwfciv.cn/p-165990-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E88085.html)
 
 ## 全网合作新站与专题索引
 
@@ -64,21 +64,21 @@
 - [高铁改签手续费太贵了？搞清规则其实能省不少](https://ezsnjlp.cn/hu5xa/8cn8rl.shtml)
 - [欧美性生活避坑：看懂4个底层逻辑（2026实用解决方法）](https://ndgmrcm.cn/p-60527-f2-E6ACA7E7BE8EE680A7E7949FE6B4BB.html)
 - [嫂子职业值得吗？一份上手前检查清单（2026一文看懂指南）](https://mfzetur.cn/p-43859-f4-E5AB82E5AD90E8818CE4B89A.html)
-- [过分的姐姐对比复盘](https://ndgmrcm.cn/p-9142-f4-E8BF87E58886E79A84E5A790E5A790.html)
 - [免费一级黄测评：按流程避开四类坑](https://kqhwd.cn/p-41282-f3-E5858DE8B4B9E4B880E7BAA7E9BB84.html)
+- [过分的姐姐对比复盘](https://ndgmrcm.cn/p-9142-f4-E8BF87E58886E79A84E5A790E5A790.html)
 - [末班车胶囊旅馆是什么，一次讲清（2026一文看懂指南）](https://mfzetur.cn/p-16140-f2-E69CABE78FADE8BDA6E883B6E59B8AE69785E9A686.html)
-- [免费手机录屏实用技巧与常见问题完整解答](http://wen.hpikvi.cn/p-110459-f2-E5BD95E5B18FE8BDAFE4BBB6E6898BE69CBAE78988E5858DE8B4B9E5AE9EE794A8E696B9E6B395.html)
-- [加菲猫是什么品种：真实身份与文化符号的深度解析](http://wen.sxntmg.cn/p-141054-E58AA0E88FB2E78CABE698AFE4BB80E4B988E59381E7A78D.html)
-- [原生家庭测试：揭秘那些年我们被忽视的心理陷阱](http://wen.ucibwv.cn/p-144988-E58E9FE7949FE5AEB6E5BAADE6B58BE8AF95.html)
-- [SK海力士离婚案一审二审结果全解析：关键财产分割细节与影响](http://wen.vtvvkd.cn/p-144960-SKE6B5B7E58A9BE5A3ABE7A6BBE5A99AE6A188E4B880E5AEA1E5928CE4BA8CE5AEA1E7BB93E69E9C.html)
-- [原生家庭创伤自救方法：从认知重构到行为阻断](http://wen.xezwrm.cn/p-153133-E58E9FE7949FE5AEB6E5BAADE5889BE4BCA4E887AAE69591E696B9E6B395.html)
-- [快递公司把快递丢了怎么赔偿标准：保价与未保价的真实差异](http://wen.jqvpre.cn/p-146027-E5BFABE98092E585ACE58FB8E68A8AE5BFABE98092E4B8A2E4BA86E6808EE4B988E8B594E581BFE6A087E58786.html)
-- [艾尔登法环全攻略：核心地图、BOSS与流派完整解析](http://wen.edatyu.cn/p-153444-E889BEE5B094E799BBE6B395E78EAFE585A8E694BBE795A5.html)
-- [婚前试爱床戏避坑要点与代表作品评析](http://wen.xmysed.cn/p-87440-f2-E5A99AE5898DE8AF95E788B1E5BA8AE6888FE981BFE59D91E8A681E782B9.html)
-- [美国队长1口碑评分与争议焦点完整梳理](http://wen.pkwtfy.cn/p-87319-f2-E7BE8EE59BBDE9989FE995BF1E981BFE59D91E8A681E782B9.html)
-- [为什么连不起家里的wifi：信号弱、频段冲突、设备限制三大原因实测排查](http://wen.tvxwxq.cn/p-179396-E4B8BAE4BB80E4B988E8BF9EE4B88DE8B5B7E5AEB6E9878CE79A84wifi.html)
-- [ENGFBU问答攻略专题首页](http://wen.engfbu.cn/)
-- [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](http://wen.xgobab.cn/p-152831-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E694BBE795A5.html)
-- [小红书视频的好是什么意思：从算法逻辑到内容质量的真实解读](http://wen.lrnmvo.cn/p-178862-E5B08FE7BAA2E4B9A6E8A786E9A291E79A84E5A5BDE698AFE4BB80E4B988E6848FE6809D.html)
-- [小井胡同选攻略与常见避坑指南](http://wen.vdmyyh.cn/p-86692-f2-E5B08FE4BA95E883A1E5908CE8AFA6E7BB86E8A7A3E69E90.html)
+- [相亲后判断对方诚意的细节怎么写：三个反常识信号比千言万语更有效](https://kqhwd.cn/p-181438-E79BB8E4BAB2E5908EE588A4E696ADE5AFB9E696B9E8AF9AE6848FE79A84E7BB86E88A82E6808EE4B988E58699.html)
+- [cart医保能报销吗？医保报销范围与个人账户实际用途全解析](https://kqhwd.cn/p-181472-cartE58CBBE4BF9DE883BDE68AA5E99480E59097.html)
+- [cart细胞疗法进医保了吗：2024年全国医保目录调整全解读](https://kqhwd.cn/p-181397-cartE7BB86E8839EE79697E6B395E8BF9BE58CBBE4BF9DE4BA86E59097.html)
+- [想你了怎么说高情商表达句子图片：情感文案与视觉设计实操指南](https://kqhwd.cn/p-181297-E683B3E4BDA0E4BA86E6808EE4B988E8AFB4E9AB98E68385E59586E8A1A8E8BEBEE58FA5E5AD90E59BBEE78987.html)
+- [CAR-T进医保最新进展：费用、医院与医保报销全解析](https://ndgmrcm.cn/p-181481-cartE8BF9BE58CBBE4BF9DE69C80E696B0E68385E586B5E69BB4E696B0.html)
+- [柯洁为什么这么厉害：围棋巅峰对决背后的实力与思维拆解](https://ndgmrcm.cn/p-153938-E69FAFE6B481E4B8BAE4BB80E4B988E8BF99E4B988E58E89E5AEB3.html)
+- [夫妻俩捎代驾大叔20公里回城区怎么走：路线规划与安全避坑实录](https://ndgmrcm.cn/p-181421-E5A4ABE5A6BBE4BFA9E68D8EE4BBA3E9A9BEE5A4A7E58F9420E585ACE9878CE59B9EE59F8EE58CBAE6808EE4B988E8B5B0.html)
+- [CAR-T疗法进医保最新进展：2024年覆盖范围与医保支付真实情况](https://ndgmrcm.cn/p-181384-cartE8BF9BE58CBBE4BF9DE69C80E696B0E68385E586B5.html)
+- [想你了高情商回应方法：三种场景下的精准止损与拉近指南](https://ndgmrcm.cn/p-181333-E683B3E4BDA0E4BA86E9AB98E68385E59586E59B9EE5BA94E696B9E6B395.html)
+- [KSG与深圳DYG怎么选？看懂这两点再下手不踩坑](https://rpkkrdu.cn/p-181501-ksgE6B7B1E59CB3dygE6808EE4B988E98089.html)
+- [相亲时怎么判断是否看对眼：数据与心理双向验证指南](https://pdihahh.cn/p-171788-E79BB8E4BAB2E697B6E6808EE4B988E588A4E696ADE698AFE590A6E79C8BE5AFB9E79CBC.html)
+- [婆媳相处如何建立边界感：从‘无底线’到‘恰到好处’的生存指南](https://pdihahh.cn/p-181271-E5A986E5AAB3E79BB8E5A484E5A682E4BD95E5BBBAE7AB8BE8BEB9E7958CE6849F.html)
+- [婆媳相处十大忠告：从冲突根源到化解实操全解析](https://pdihahh.cn/p-181280-E5A986E5AAB3E79BB8E5A484E58D81E5A4A7E5BFA0E5918A.html)
+- [cart纳入医保的国家：全球范围内的覆盖现状与政策解读](https://rpkkrdu.cn/p-181477-cartE7BAB3E585A5E58CBBE4BF9DE79A84E59BBDE5AEB6.html)
 
