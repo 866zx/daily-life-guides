@@ -42,12 +42,12 @@
 - [绿龙官宣下放zont1x避坑指南：真实配置与性能测评实测](https://866zx.github.io/daily-life-guides/p-336983.html) — [原文直达](http://wen.engfbu.cn/p-152830-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E4BA86E59097.html)
 - [内存市场反转买方开始出货怎么办？实战避坑与价格走势分析](https://866zx.github.io/daily-life-guides/p-340007.html) — [原文直达](https://ullevam.cn/p-158037-E58685E5AD98E5B882E59CBAE58F8DE8BDACE4B9B0E696B9E5BC80E5A78BE587BAE8B4A7E6808EE4B988E58A9E.html)
 - [燕云十六声一曲归听哭少东家攻略：关键剧情与通关要点解析](https://866zx.github.io/daily-life-guides/p-356256.html) — [原文直达](https://kmwht.cn/p-177935-E78795E4BA91E58D81E585ADE5A3B0E4B880E69BB2E5BD92E590ACE593ADE5B091E4B89CE5AEB6E694BBE795A5.html)
+- [ksg深圳dyg攻略详解：核心要点与实战避坑全解析](https://866zx.github.io/daily-life-guides/p-358659.html) — [原文直达](https://lcnzwhk.cn/p-180607-ksgE6B7B1E59CB3dygE694BBE795A5E8AFA6E8A7A3.html)
 - [bin续约仪式嘉宾寄语心理原因深度解读：从职业规划到情感表达的全景分析](https://866zx.github.io/daily-life-guides/p-332817.html) — [原文直达](http://wen.ucibwv.cn/p-145595-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988E6848FE6809D.html)
 - [bin续约仪式嘉宾寄语 心理原因怎么写：核心逻辑与避坑指南](https://866zx.github.io/daily-life-guides/p-332816.html) — [原文直达](http://wen.sxntmg.cn/p-145596-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E6808EE4B988E58699.html)
 - [bin续约仪式嘉宾寄语背后：心理博弈与传递的真实逻辑](https://866zx.github.io/daily-life-guides/p-332815.html) — [原文直达](http://wen.ucibwv.cn/p-145597-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [现场直击美对古巴军事打击：避坑视频真实拍摄与分析实录](https://866zx.github.io/daily-life-guides/p-345958.html) — [原文直达](https://ndgmrcm.cn/p-165989-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E8A786E9A291.html)
 - [现场直击美对古巴军事打击 避坑者：识别虚假战报的3个硬指标](https://866zx.github.io/daily-life-guides/p-345832.html) — [原文直达](https://wtwfciv.cn/p-165990-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E88085.html)
-- [现场直击美对古巴军事打击避坑中国：地缘博弈下的真实情报](https://866zx.github.io/daily-life-guides/p-345831.html) — [原文直达](https://wtwfciv.cn/p-165988-E78EB0E59CBAE79BB4E587BBE7BE8EE5AFB9E58FA4E5B7B4E5869BE4BA8BE68993E587BBE981BFE59D91E4B8ADE59BBD.html)
 
 ## 全网合作新站与专题索引
 
@@ -65,8 +65,8 @@
 - [欧美性生活避坑：看懂4个底层逻辑（2026实用解决方法）](https://ndgmrcm.cn/p-60527-f2-E6ACA7E7BE8EE680A7E7949FE6B4BB.html)
 - [嫂子职业值得吗？一份上手前检查清单（2026一文看懂指南）](https://mfzetur.cn/p-43859-f4-E5AB82E5AD90E8818CE4B89A.html)
 - [过分的姐姐对比复盘](https://ndgmrcm.cn/p-9142-f4-E8BF87E58886E79A84E5A790E5A790.html)
-- [末班车胶囊旅馆是什么，一次讲清（2026一文看懂指南）](https://mfzetur.cn/p-16140-f2-E69CABE78FADE8BDA6E883B6E59B8AE69785E9A686.html)
 - [免费一级黄测评：按流程避开四类坑](https://kqhwd.cn/p-41282-f3-E5858DE8B4B9E4B880E7BAA7E9BB84.html)
+- [末班车胶囊旅馆是什么，一次讲清（2026一文看懂指南）](https://mfzetur.cn/p-16140-f2-E69CABE78FADE8BDA6E883B6E59B8AE69785E9A686.html)
 - [免费手机录屏实用技巧与常见问题完整解答](http://wen.hpikvi.cn/p-110459-f2-E5BD95E5B18FE8BDAFE4BBB6E6898BE69CBAE78988E5858DE8B4B9E5AE9EE794A8E696B9E6B395.html)
 - [加菲猫是什么品种：真实身份与文化符号的深度解析](http://wen.sxntmg.cn/p-141054-E58AA0E88FB2E78CABE698AFE4BB80E4B988E59381E7A78D.html)
 - [原生家庭测试：揭秘那些年我们被忽视的心理陷阱](http://wen.ucibwv.cn/p-144988-E58E9FE7949FE5AEB6E5BAADE6B58BE8AF95.html)
